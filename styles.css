@@ -1322,3 +1322,8 @@ main {
   background:#1558b0;
   transform:translateY(-2px);
 }
+/* ===== SOM Lab emblem ===== */
+.brand-som{ height:40px; width:auto; display:block; flex:0 0 auto; }
+.hero-emblem{ display:block; width:clamp(84px, 13vw, 132px); height:auto; margin-bottom:14px; filter:drop-shadow(0 6px 16px rgba(0,0,0,.35)); }
+@media (max-width: 860px){ .site-header .brand .brand-som{ height:30px; } }
+@media (max-width: 640px){ .site-header .brand .brand-som{ display:none; } }
