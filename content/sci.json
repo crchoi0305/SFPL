@@ -56,7 +56,9 @@
       "year": "2026",
       "title": "An Automated Flow Platform for the Rapid Synthesis and Degradation of Lipoic-Acid Based Copolymers",
       "venue": "J. Am. Chem. Soc.",
-      "doi": "https://doi.org/10.1021/jacs.6c14369"
+      "bib": "ASAP",
+      "doi": "https://doi.org/10.1021/jacs.6c14369",
+      "image": "/content/assets/sci/acs_jacs.6c14369.png"
     },
     {
       "authors": [
@@ -234,7 +236,8 @@
       "title": "Human Skin-Inspired Flexible Pressure Sensor with Multi-Modulus Porous Structure",
       "venue": "Adv. Electron. Mater.",
       "bib": "12, e00629",
-      "doi": "https://doi.org/10.1002/aelm.202500629"
+      "doi": "https://doi.org/10.1002/aelm.202500629",
+      "image": "/content/assets/sci/wiley_aelm.202500629.png"
     },
     {
       "authors": [
@@ -475,7 +478,8 @@
       "title": "Gallol-Based Block Copolymer with a High Flory–Huggins Interaction Parameter for Next-Generation Lithography",
       "venue": "Macromolecules",
       "bib": "55, 10797-10803",
-      "doi": "https://doi.org/10.1021/acs.macromol.2c01633"
+      "doi": "https://doi.org/10.1021/acs.macromol.2c01633",
+      "image": "/content/assets/sci/acs_macromol.2c01633.png"
     },
     {
       "authors": [
@@ -518,7 +522,8 @@
       "title": "Triboelectric UV patterning for wearable one-terminal tactile sensor array to perceive dynamic contact motions",
       "venue": "Nano Energy",
       "bib": "98, 107320",
-      "doi": "https://doi.org/10.1016/j.nanoen.2022.107320"
+      "doi": "https://doi.org/10.1016/j.nanoen.2022.107320",
+      "image": "/content/assets/sci/els_nanoen.2022.107320.jpg"
     },
     {
       "authors": [
@@ -625,7 +630,8 @@
       "title": "Thin-Film Morphology of Symmetric Six-Arm Star-Shaped Poly(methyl methacrylate)-block-Polystyrene Copolymers",
       "venue": "Macromolecules",
       "bib": "54, 316-326",
-      "doi": "https://doi.org/10.1021/acs.macromol.0c02384"
+      "doi": "https://doi.org/10.1021/acs.macromol.0c02384",
+      "image": "/content/assets/sci/acs_macromol.0c02384.png"
     },
     {
       "authors": [
@@ -1243,7 +1249,8 @@
       "title": "Vertically Oriented Nanostructures of Poly(3-dodecylthiophene)-Containing Rod–Coil Block Copolymers",
       "venue": "Macromolecules",
       "bib": "51, 4956-4965",
-      "doi": "https://doi.org/10.1021/acs.macromol.7b02739"
+      "doi": "https://doi.org/10.1021/acs.macromol.7b02739",
+      "image": "/content/assets/sci/acs_macromol.7b02739.png"
     },
     {
       "authors": [
