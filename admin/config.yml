@@ -40,7 +40,7 @@ collections:
             fields:
               - { label: "Name", name: "name", widget: "string" }
               - { label: "Photo", name: "photo", widget: "image", choose_url: false }
-              - { label: "B.S.", name: "bs", widget: "string" }
+              - { label: "B.S.", name: "bs", widget: "string", hint: "학교 + 학과 + (입학연도~) 순서로 입력. 예: Kyungpook National University, School of Chemical Engineering and Applied Chemistry (2025~Present)" }
               - { label: "M.S./Ph.D.", name: "ms", widget: "string", required: false }
               - { label: "Research", name: "research", widget: "string", required: false }
               - { label: "Email", name: "email", widget: "string", required: false }
