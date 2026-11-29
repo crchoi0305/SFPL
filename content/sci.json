@@ -4,6 +4,64 @@
       "authors": [
         {
           "is_lab": false,
+          "name": "S.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Han"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "J.W.Ka"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "H.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "Y.H.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "K.Kajal"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Read de Alaniz"
+        },
+        {
+          "is_lab": false,
+          "name": "C.M.Bates",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "Y.J.Choi",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2026",
+      "title": "An Automated Flow Platform for the Rapid Synthesis and Degradation of Lipoic-Acid Based Copolymers",
+      "venue": "J. Am. Chem. Soc.",
+      "doi": "https://doi.org/10.1021/jacs.6c14369"
+    },
+    {
+      "authors": [
+        {
+          "is_lab": false,
           "name": "K.W.Kim",
           "roles": [
             "co-first"
@@ -107,6 +165,76 @@
       "doi": "https://doi.org/10.1016/j.porgcoat.2025.109711",
       "note": "[JCR < 7%]",
       "image": "/assets/sci/prog.org.coat.-2026_109711.jpg"
+    },
+    {
+      "authors": [
+        {
+          "is_lab": false,
+          "name": "H.Park"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "M.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "C.Noh"
+        },
+        {
+          "is_lab": false,
+          "name": "S.Myoung"
+        },
+        {
+          "is_lab": false,
+          "name": "H.Lim"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Han"
+        },
+        {
+          "is_lab": false,
+          "name": "C.Park"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "E.Lee"
+        },
+        {
+          "is_lab": false,
+          "name": "S.Park",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "D.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "G.Lee",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2026",
+      "title": "Human Skin-Inspired Flexible Pressure Sensor with Multi-Modulus Porous Structure",
+      "venue": "Adv. Electron. Mater.",
+      "bib": "12, e00629",
+      "doi": "https://doi.org/10.1002/aelm.202500629"
     },
     {
       "authors": [
@@ -316,6 +444,85 @@
     {
       "authors": [
         {
+          "is_lab": false,
+          "name": "A.K.Mishra"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Lee"
+        },
+        {
+          "is_lab": false,
+          "name": "S.Kang"
+        },
+        {
+          "is_lab": false,
+          "name": "E.Kim"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "J.K.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2022",
+      "title": "Gallol-Based Block Copolymer with a High Flory–Huggins Interaction Parameter for Next-Generation Lithography",
+      "venue": "Macromolecules",
+      "bib": "55, 10797-10803",
+      "doi": "https://doi.org/10.1021/acs.macromol.2c01633"
+    },
+    {
+      "authors": [
+        {
+          "is_lab": false,
+          "name": "J.Jang"
+        },
+        {
+          "is_lab": false,
+          "name": "D.W.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "J.H.Lee"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "M.Go"
+        },
+        {
+          "is_lab": false,
+          "name": "J.K.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "U.Jeong",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2022",
+      "title": "Triboelectric UV patterning for wearable one-terminal tactile sensor array to perceive dynamic contact motions",
+      "venue": "Nano Energy",
+      "bib": "98, 107320",
+      "doi": "https://doi.org/10.1016/j.nanoen.2022.107320"
+    },
+    {
+      "authors": [
+        {
           "is_lab": true,
           "name": "C.Choi"
         },
@@ -368,6 +575,57 @@
       "doi": "https://doi.org/10.1002/adfm.202200883",
       "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/3c4fbdf6-88dd-4a12-af8a-daf0f0e18d19/adfm202270146-gra-0001-m.jpg",
       "note": "[JCR < 5%, Featured as Inside Back Cover]"
+    },
+    {
+      "authors": [
+        {
+          "is_lab": false,
+          "name": "S.Y.Park"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Jang"
+        },
+        {
+          "is_lab": false,
+          "name": "E.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "Y.Seo"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Lee"
+        },
+        {
+          "is_lab": false,
+          "name": "J.K.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "H.U.Jeong"
+        },
+        {
+          "is_lab": false,
+          "name": "J.U.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2021",
+      "title": "Thin-Film Morphology of Symmetric Six-Arm Star-Shaped Poly(methyl methacrylate)-block-Polystyrene Copolymers",
+      "venue": "Macromolecules",
+      "bib": "54, 316-326",
+      "doi": "https://doi.org/10.1021/acs.macromol.0c02384"
     },
     {
       "authors": [
@@ -950,6 +1208,42 @@
       "bib": "51, 10223-10229",
       "image": "/content/assets/sci/acs_acs.macromol.8b02278.png",
       "doi": "https://doi.org/10.1021/acs.macromol.8b02278"
+    },
+    {
+      "authors": [
+        {
+          "is_lab": false,
+          "name": "K.S.Lee"
+        },
+        {
+          "is_lab": false,
+          "name": "J.Lee"
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi"
+        },
+        {
+          "is_lab": false,
+          "name": "Y.Seo"
+        },
+        {
+          "is_lab": false,
+          "name": "H.C.Moon"
+        },
+        {
+          "is_lab": false,
+          "name": "J.K.Kim",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2018",
+      "title": "Vertically Oriented Nanostructures of Poly(3-dodecylthiophene)-Containing Rod–Coil Block Copolymers",
+      "venue": "Macromolecules",
+      "bib": "51, 4956-4965",
+      "doi": "https://doi.org/10.1021/acs.macromol.7b02739"
     },
     {
       "authors": [
