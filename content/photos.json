@@ -280,7 +280,8 @@
         "/content/assets/photos/yjj.jpg",
         "/content/assets/photos/crc.jpg",
         "/content/assets/photos/kakaotalk_20260415_155626730.png",
-        "/content/assets/photos/KMJ.jpg"
+        "/content/assets/photos/KMJ.jpg",
+        "/content/assets/photos/JS Kim.jpg"
       ]
     },
     {
@@ -389,6 +390,19 @@
         "/content/assets/photos/단체사진3.jpg",
         "/content/assets/photos/강유빈 발표.jpg",
         "/content/assets/photos/민정발표.jpg"
+      ]
+    },
+    {
+      "date": "2026.11.23",
+      "title": "POLY-CHAR 2026 참석 및 발표",
+      "desc": "태국 치앙마이에서 개최된 POLY-CHAR 2026 학회 발표",
+      "images": [
+        "/content/assets/photos/KakaoTalk_20261202_184824948_03.jpg",
+        "/content/assets/photos/KakaoTalk_20261202_184824948_04.jpg",
+        "/content/assets/photos/KakaoTalk_20261202_184824948_12.jpg",
+        "/content/assets/photos/KakaoTalk_20261202_184824948_15.jpg",
+        "/content/assets/photos/KakaoTalk_20261202_184824948_16.jpg",
+        "/content/assets/photos/KakaoTalk_20261202_184824948_18.jpg"
       ]
     }
   ]
