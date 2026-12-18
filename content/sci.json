@@ -3,6 +3,56 @@
     {
       "authors": [
         {
+          "is_lab": true,
+          "name": "Y.Jeon"
+        },
+        {
+          "is_lab": true,
+          "name": "J.S.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "M.S.Kim"
+        },
+        {
+          "is_lab": false,
+          "name": "D.M.Ngo"
+        },
+        {
+          "is_lab": false,
+          "name": "H.M.Jung"
+        },
+        {
+          "is_lab": false,
+          "name": "B.G.Cho",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": false,
+          "name": "G.Shin",
+          "roles": [
+            "corresponding"
+          ]
+        },
+        {
+          "is_lab": true,
+          "name": "C.Choi",
+          "roles": [
+            "corresponding"
+          ]
+        }
+      ],
+      "year": "2027",
+      "title": "Toughening and Sustainability Enhancement of Poly(lactic acid) via Melt Blending–Induced In Situ Polymerization of α-Lipoic Acid",
+      "venue": "Small",
+      "bib": "Accepted",
+      "note": ""
+    },
+    {
+      "authors": [
+        {
           "is_lab": false,
           "name": "S.Choi"
         },
@@ -56,7 +106,7 @@
       "year": "2026",
       "title": "An Automated Flow Platform for the Rapid Synthesis and Degradation of Lipoic-Acid Based Copolymers",
       "venue": "J. Am. Chem. Soc.",
-      "bib": "ASAP",
+      "bib": "148, 51420-51429",
       "doi": "https://doi.org/10.1021/jacs.6c14369",
       "image": "/content/assets/sci/acs_jacs.6c14369.png"
     },
