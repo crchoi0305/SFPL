@@ -467,7 +467,7 @@
 
     // 로컬 이미지는 Netlify Image CDN으로 경량화(webp), 외부 URL은 그대로
     const finalSrc = imgSrc && imgSrc.startsWith("/")
-      ? `/.netlify/images?url=${encodeURI(imgSrc)}&w=600&q=72&fm=webp`
+      ? `/.netlify/images?url=${encodeURI(imgSrc)}&w=900&q=88&fm=webp`
       : imgSrc;
 
     // 외부(출판사) 이미지가 만료/차단되면 깨진 아이콘 대신 "No image" 자리표시자로 대체
